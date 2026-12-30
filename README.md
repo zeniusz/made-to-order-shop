@@ -139,6 +139,15 @@ Style me works without it. To let Claude read the photo, deploy `worker/claude-v
 
 `assets/img/library` holds the concept images: 33 fabric swatches, 33 fabric textures, 13 suits, 13 jacket-only views and 10 standalone shoe styles from the supplied pack, plus 41 photos of the classic suit in each fabric (`cloths`). The fabric photos were made with an image generator from the classic navy suit photo and each fabric's swatch, three at a time on one sheet, then cut apart, so they are illustrations and the weave detail is approximate. Textures are synthetic. The shoe photos are crops from one generated board. Cloth names, compositions and all prices are fictional demo values, not retail prices.
 
+## Design polish
+
+A review pass against common "AI-generated look" tells, using the [unslop](https://github.com/heydamir/unslop) skill (CC-BY-4.0, by Damir Sokolovsky). The layout, content and section order are unchanged. What changed in `css/style.css`:
+
+- **Quieter labels.** The eyebrow and the logo used very wide letter-spacing. They now sit close to normal spacing, so the serif and the photos carry the look.
+- **Flat monogram placeholders.** The monogram preview and the lining swatch used gradients and a white text shadow. They are now flat fills, which read as fabric rather than as glossy UI.
+
+Still to do: a full visual review in the browser on desktop and phone, and a closer look at the empty states and the advisor screens.
+
 ## Notes
 
 An independent concept, not an official product of any brand. Photos were generated for this prototype. Prices, appointment times, availability and size suggestions are illustrative, not real fit advice. The code is MIT licensed.
