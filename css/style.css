@@ -27,7 +27,7 @@ button,input,select{font:inherit;color:inherit}
 
 /* bar */
 .bar{position:sticky;top:0;z-index:30;height:var(--bar);background:var(--bg);border-bottom:1px solid var(--line);display:grid;grid-template-columns:48px 1fr auto 48px;align-items:center;padding:0 calc(var(--gr) - 12px) 0 calc(var(--gl) - 12px)}
-.logo{justify-self:center;text-decoration:none;font-weight:600;letter-spacing:.14em;font-size:.95rem}
+.logo{justify-self:center;text-decoration:none;font-weight:600;letter-spacing:.03em;font-size:.95rem}
 .icon{width:48px;height:48px;display:grid;place-items:center;background:none;border:0;cursor:pointer;position:relative;text-decoration:none}
 .bag span{position:absolute;right:8px;top:9px;min-width:16px;height:16px;border-radius:8px;background:var(--btn);color:var(--btn-ink);font-size:.62rem;font-weight:600;display:grid;place-items:center;padding:0 4px}
 
@@ -331,7 +331,7 @@ select{max-width:220px}
 .stylist-modal-head{display:grid;gap:7px;padding-right:38px}
 .stylist-modal-head h2{font-size:clamp(1.25rem,2vw,1.65rem)}
 .stylist-modal-head .muted{font-size:.9rem;max-width:680px}
-.eyebrow{font-size:.7rem;letter-spacing:.15em;font-weight:600;color:var(--muted)}
+.eyebrow{font-size:.75rem;letter-spacing:.02em;font-weight:600;color:var(--muted)}
 .stylist-modal-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(245px,.9fr);gap:22px;min-width:0}
 .stylist-modal-grid>.stylist{min-width:0}
 .stylist-modal-grid .thread{max-height:min(260px,32vh);min-height:120px}
@@ -380,13 +380,13 @@ select{max-width:220px}
 .large-swatch{background-size:cover;background-position:center;background-repeat:no-repeat}
 .piece .sw{background-size:cover!important;background-position:center;background-repeat:no-repeat}
 .review-product-photo{width:100%;height:100%;object-fit:contain;padding:5%;mix-blend-mode:multiply}
-.review-monogram{width:100%;height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#ebe5d7,#d5c9ae);position:relative;overflow:hidden}
+.review-monogram{width:100%;height:100%;display:grid;place-items:center;background:#e4dccb;position:relative;overflow:hidden}
 .review-monogram:before{content:'';position:absolute;inset:10%;border:1px solid rgba(94,73,49,.25)}
-.review-monogram span{font-family:Georgia,serif;color:#7a2538;font-size:clamp(1.3rem,4vw,2.6rem);letter-spacing:.08em;text-shadow:0 1px 0 #fff;position:relative}
+.review-monogram span{font-family:Georgia,serif;color:#7a2538;font-size:clamp(1.3rem,4vw,2.6rem);letter-spacing:.02em;position:relative}
 .monogram-preview{display:grid;grid-template-columns:90px minmax(0,1fr);gap:12px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:var(--r);background:#f7f5f1;margin-top:12px;max-width:420px}
-.monogram-lining{height:82px;display:grid;place-items:center;background:linear-gradient(145deg,#eee4d3,#d7c5a5);border:1px solid rgba(115,85,57,.18);position:relative;overflow:hidden}
+.monogram-lining{height:82px;display:grid;place-items:center;background:#e9dfcc;border:1px solid rgba(115,85,57,.18);position:relative;overflow:hidden}
 .monogram-lining:before{content:'';position:absolute;inset:7px;border:1px solid rgba(115,85,57,.22)}
-.mono-stitch{font:600 1.5rem/1 Georgia,serif;color:#78293b;letter-spacing:.1em;text-shadow:0 1px 0 rgba(255,255,255,.8);z-index:1}
+.mono-stitch{font:600 1.5rem/1 Georgia,serif;color:#78293b;letter-spacing:.03em;z-index:1}
 .monogram-preview.is-placeholder .mono-stitch{opacity:.65}
 .monogram-copy{display:grid;gap:4px;min-width:0}
 .monogram-copy b{font-size:.86rem;font-weight:600}
