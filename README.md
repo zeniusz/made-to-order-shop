@@ -141,6 +141,7 @@ Style me works without it. To let Claude read the photo, deploy `worker/claude-v
 
 ## Design polish
 
+- Removed decorative arrows and icons, and helper lines that repeated what the screen already shows.
 - Numbered step tabs, no grey bands beside the photo, chosen cloth shown with the price.
 - Normal letter-spacing on the logo and labels.
 - Flat monogram placeholders instead of gradients and text shadows.

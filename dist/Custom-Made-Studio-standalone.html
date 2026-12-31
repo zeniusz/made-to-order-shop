@@ -1153,7 +1153,7 @@ html:has(body.adv){scroll-padding-top:72px;scroll-padding-bottom:110px}
           <span><button type="button" class="textbtn" id="resumeYes">Resume</button><button type="button" class="textbtn" id="resumeNo">Start fresh</button></span>
         </div>
         <section class="styleme first" id="styleMe" aria-labelledby="smTitle">
-          <h2 id="smTitle"><button type="button" class="sm-toggle" id="smToggle" aria-expanded="false" aria-controls="smBody"><span>Style me<small>Describe it or add a photo</small></span><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button></h2>
+          <h2 id="smTitle"><button type="button" class="sm-toggle" id="smToggle" aria-expanded="false" aria-controls="smBody"><span>Style me</span><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button></h2>
           <div id="smBody" hidden>
           <div class="sm-bar">
             <input id="smText" type="text" placeholder="Describe the occasion, colours or budget" autocomplete="off" maxlength="240" aria-label="Describe what you need">
@@ -3300,7 +3300,7 @@ window.StyleEngine = (function () {
     renderReview(st.tab === 4);
     renderAdvisor(); paintStage();
     $('total').textContent = money(total());
-    $('eta').textContent = cloth().name + ' · Ready in 2–3 weeks';
+    $('eta').textContent = 'Ready in 2–3 weeks';
     var n = 1; D.extras.forEach(function (x) { if (st.on[x.id]) n++; });
     $('bagCount').textContent = n;
     updateCta();
