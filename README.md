@@ -141,12 +141,10 @@ Style me works without it. To let Claude read the photo, deploy `worker/claude-v
 
 ## Design polish
 
-A review pass against common "AI-generated look" tells, using the [unslop](https://github.com/heydamir/unslop) skill (CC-BY-4.0, by Damir Sokolovsky). The layout, content and section order are unchanged. What changed in `css/style.css`:
+- Normal letter-spacing on the logo and labels.
+- Flat monogram placeholders instead of gradients and text shadows.
 
-- **Quieter labels.** The eyebrow and the logo used very wide letter-spacing. They now sit close to normal spacing, so the serif and the photos carry the look.
-- **Flat monogram placeholders.** The monogram preview and the lining swatch used gradients and a white text shadow. They are now flat fills, which read as fabric rather than as glossy UI.
-
-Still to do: a full visual review in the browser on desktop and phone, and a closer look at the empty states and the advisor screens.
+Guided by the [unslop](https://github.com/heydamir/unslop) skill (CC-BY-4.0, by Damir Sokolovsky).
 
 ## Notes
 
