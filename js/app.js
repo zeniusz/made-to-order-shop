@@ -1288,7 +1288,7 @@
     renderReview(st.tab === 4);
     renderAdvisor(); paintStage();
     $('total').textContent = money(total());
-    $('eta').textContent = 'Ready in 2–3 weeks';
+    $('eta').textContent = cloth().name + ' · Ready in 2–3 weeks';
     var n = 1; D.extras.forEach(function (x) { if (st.on[x.id]) n++; });
     $('bagCount').textContent = n;
     updateCta();

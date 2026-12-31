@@ -1063,3 +1063,12 @@ body.adv #bag{display:none}
 .adv-try{margin-bottom:8px}
 .adv-save-help{font-size:12px;color:var(--muted)}
 html:has(body.adv){scroll-padding-top:72px;scroll-padding-bottom:110px}
+/* ---- product-page pass ---- */
+.photo[data-view="full"]{width:min(100%,max(200px,calc((100vh - var(--bar) - 210px) * 2 / 3)))}
+.tabs{counter-reset:step}
+.tab::before{counter-increment:step;content:counter(step);display:inline-grid;place-items:center;width:18px;height:18px;margin-right:6px;border-radius:50%;border:1px solid currentColor;font-size:.7rem}
+.tab.done::before{content:"\2713"}
+.tab[aria-selected="true"]{font-weight:600}
+.designs{margin-bottom:32px}
+@media (max-width:520px){.tab{padding-inline:6px}.tab::before{display:none}}
+
