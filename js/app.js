@@ -1507,7 +1507,7 @@
       var card = el('div', 'sm-card' + (on ? ' on' : ''));
       var img = el('img', 'look'); img.src = dz ? 'assets/img/' + dz.image : 'assets/img/catalog/' + look.image; img.alt = dz ? dz.name : meta.title; img.loading = 'lazy';
       var body = el('div', 'sm-body');
-      body.appendChild(el('span', 'tag', i === 0 ? 'BEST MATCH' : 'ALTERNATIVE'));
+      body.appendChild(el('span', 'tag', i === 0 ? 'Best match' : 'Alternative'));
       body.appendChild(el('h3', '', dz ? dz.name : meta.title));
       var cl = el('div', 'sm-cloth'); var dot = el('i'); dot.style.background = c.c; cl.appendChild(dot); cl.appendChild(document.createTextNode(c.name + ' · ' + money(clothPrice(c)))); body.appendChild(cl);
       body.appendChild(el('span', 'sm-why', rec.reason));
@@ -1576,6 +1576,7 @@
   function smOpen(on) { $('smBody').hidden = !on; $('smToggle').setAttribute('aria-expanded', String(on)); $('styleMe').classList.toggle('open', on); }
   $('smToggle').onclick = function () { var on = $('smBody').hidden; smOpen(on); if (on) $('smText').focus(); };
   $('smFile').addEventListener('change', function () { smOpen(true); });
+  smOpen(true); /* the stylist is the main feature, so it starts open */
   $('goStyleMe').onclick = function () { smOpen(true); showTab(0); setTimeout(function () { $('styleMe').scrollIntoView({ behavior: 'smooth', block: 'start' }); $('smText').focus(); }, 60); };
   smChips(SM_START);
 

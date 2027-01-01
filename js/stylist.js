@@ -47,7 +47,7 @@ window.StyleEngine = (function () {
   }
   var NAMES = [['Navy', '#1d2a44'], ['Midnight blue', '#18233a'], ['Black', '#121316'], ['Charcoal', '#3a3d43'], ['Grey', '#6f737a'], ['Light grey', '#aeb1b5'], ['Sand', '#b9a68a'], ['Taupe', '#9b8262'], ['Blue', '#3f6ea8'], ['Blue-grey', '#42536b'], ['Forest green', '#2c4538'], ['Burgundy', '#5a2030'], ['Cream', '#e8ddc8'], ['Brown', '#5e4540'], ['Dark brown', '#564433'], ['Rust', '#8a4f2c'], ['Camel', '#b08a5b'], ['Olive', '#4d5238'], ['Sage', '#899987'], ['Plum', '#543148']];
   function closestName(h) { return NAMES.slice().sort(function (a, b) { return dist(h, a[1]) - dist(h, b[1]); })[0][0]; }
-  function title(s) { return String(s || '').replace(/\b[a-z]/g, function (c) { return c.toUpperCase(); }); }
+  function title(s) { return String(s || '').replace(/^[a-z]/, function (c) { return c.toUpperCase(); }); }
 
   /* ---- photo ---- */
   function checkFile(file) {
