@@ -132,7 +132,7 @@ select{max-width:220px}
 .card{display:grid;gap:6px;background:none;border:0;padding:0;text-align:left;cursor:pointer;min-width:0;position:relative}
 .card .img{aspect-ratio:4/5;background:var(--ground);position:relative;overflow:hidden;border-radius:2px}
 .card .img .sw{position:absolute;inset:16% 18%;border-radius:2px;box-shadow:0 10px 24px -8px rgba(0,0,0,.35)}
-.card .img img{width:100%;height:100%;object-fit:cover}
+.card .img img{width:100%;height:100%;object-fit:contain}
 .card[aria-pressed="true"] .img{outline:2px solid var(--ink);outline-offset:-2px}
 .card .nm{font-size:.88rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:22px}
 .card .sub{font-size:.78rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:-4px}
@@ -176,7 +176,6 @@ select{max-width:220px}
 .timeline li{position:relative;padding:0 0 12px 16px;font-size:.88rem}
 .timeline li::before{content:"";position:absolute;left:-5px;top:6px;width:8px;height:8px;border-radius:50%;background:#fff;border:1px solid var(--ink)}
 .timeline li b{font-weight:500}
-#save{margin-top:20px}
 .codebox{margin-top:16px;border:1px solid var(--line);border-radius:var(--r);padding:18px;display:grid;gap:10px;justify-items:start;background:var(--ground)}
 .code{font:500 1.8rem/1 var(--mono);letter-spacing:.12em}
 
@@ -534,7 +533,13 @@ select{max-width:220px}
 body.adv .advisor-view{display:block}
 body.adv .tabs,body.adv .panes,body.adv .panel-foot,body.adv .cta,body.adv .strip,body.adv .stage,body.adv .how,body.adv .footer{display:none}
 body.adv .studio{display:block;min-height:0;max-width:none}
-body.adv .panel{border-left:0}
+body.adv .panel{border-left:0;background:var(--ground)}
+body.adv .advisor-view{background:var(--ground)}
+body.adv .adv-ws .btn.ghost{background:#fff}
+.panel-foot .btn{white-space:nowrap}
+@media(max-width:560px){.panel-foot .btn{padding-left:16px;padding-right:16px}}
+body.adv .adv-open.adv-panel,body.adv .adv-bar .adv-panel:not(.adv-open){background:#fff}
+body.adv .adv-state:not(.is-ready):not(.is-follow){background:#fff}
 .adv-ws{--gap:24px;max-width:1200px;margin:0 auto;padding:24px clamp(16px,3vw,32px) 24px;font-size:15px;color:var(--ink)}
 .adv-ws [hidden]{display:none!important}
 .adv-ws h2,.adv-ws h3,.adv-ws h4,.adv-ws p{margin:0}

@@ -48,7 +48,7 @@ The same page has two views, switched at the top right. The customer builds the 
 ### For the customer
 
 - **Eight occasions and 13 designs.** Pick an occasion, then a design for it, each with a full-outfit photo. A jacket-only view, a fabric sample and a detail view show it closer.
-- **Style me**, inside the Cloth step. It starts collapsed. Open it, type a line or add an inspiration photo and get three ranked looks, chosen from all 13 designs and 46 cloths. Tap a colour found in the photo to re-rank around it. Pick a look to apply it, or refine with Darker, Lighter, Cheaper, More relaxed or More formal. Questions get a short answer. It runs in the browser with no setup.
+- **Style me**, inside the Cloth step. Type a line or add an inspiration photo and get three ranked looks, chosen from all 13 designs and 46 cloths. Tap a colour found in the photo to re-rank around it. Pick a look to apply it, or refine with Darker, Lighter, Cheaper, More relaxed or More formal. Questions get a short answer. It runs in the browser with no setup.
 - **The suit photo follows the fabric.** Choose any of the 46 fabrics and the suit photo changes to that fabric. Every fabric has its own photo of the same classic suit.
 - **Colour and photo matching.** Any colour, hex code or uploaded photo is matched to the closest cloths.
 - **Style presets** that say what they change. Combinations that cannot be made are disabled with the reason.

@@ -1260,7 +1260,7 @@
       $('p-' + k).hidden = k !== i;
     }
     $('prev').disabled = i === 0;
-    $('next').hidden = i === 4;
+    $('next').textContent = i === 4 ? 'Get store code' : 'Next';
     if (i === 4) { renderReview(true); renderAdvisor(); paintStage(); }
     updateCta();
     var p = document.querySelector('.panel').getBoundingClientRect().top;
@@ -1361,7 +1361,10 @@
     var n = (st.tab + (e.key === 'ArrowRight' ? 1 : 4)) % 5; showTab(n); $('tab-' + n).focus();
   });
   $('prev').onclick = function () { showTab(Math.max(0, st.tab - 1)); };
-  $('next').onclick = function () { showTab(Math.min(4, st.tab + 1)); };
+  $('next').onclick = function () {
+    if (st.tab < 4) { showTab(st.tab + 1); return; }
+    save(); $('codebox').scrollIntoView({ block: 'nearest' });
+  };
   $('cta').onclick = function () { if (st.tab === 4) save(); else showTab(4); };
   $('bag').onclick = function () { showTab(4); };
   $('more').onclick = function () { st.all = !st.all; update(); };
@@ -1391,7 +1394,6 @@
     } catch (e) { $('codebox').hidden = false; $('code').textContent = 'Could not save in this browser.'; return; }
     renderReview(true); renderAdvisor(); paintStage(); updateCta();
   }
-  $('save').onclick = save;
   $('copy').onclick = function () {
     var b = this, done = function (t) { b.textContent = t; setTimeout(function () { b.textContent = 'Copy'; }, 1600); };
     try { navigator.clipboard.writeText(st.code).then(function () { done('Copied'); }, function () { done('Copy failed'); }); } catch (e) { done('Copy failed'); }
